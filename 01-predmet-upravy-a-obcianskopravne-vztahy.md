@@ -32,6 +32,11 @@ Ustanovenie § 1 vymedzuje vecný a časový rozsah pôsobnosti zákona a súča
 
 Príklad: Ak štát v roku 1953 prevzal rodinný dom v meste na základe kúpnej zmluvy uzavretej v tiesni, spadá vec pod tento zákon; ak by však šlo o poľnohospodársky využívanú pôdu s hospodárskou budovou, zákon sa podľa odseku 4 nepoužije.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/52/2017](https://www.nsud.sk/data/att/da8/644128.1c7a98.pdf) — 27. 2. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-52-2017.md)
+  > „Reštitučné zákony upravujú vzťahy osôb označených v ňom ako osoby oprávnené a povinné, ktoré sa týkajú právnych skutočností vzniknutých v rozhodnom období z presne stanoveného právneho dôvodu; pre úspešné uplatnenie nároku oprávnenej osoby musia byť kumulatívne splnené všetky tri uvedené predpoklady.“
+
 #### DRUHÁ ČASŤ — OBLASŤ OBČIANSKOPRÁVNYCH A SPRÁVNYCH VZŤAHOV
 
 ### § 2
@@ -98,6 +103,11 @@ Písmeno b) obsahuje dve spresnenia: ak dedičovi pripadli podľa závetu len je
 
 Príklad: Vlastníčka domu, ktorý prešiel na štát, zomrela pred rokom 1991 bez závetu a zanechala dve deti a manžela. Oprávnenými osobami sú podľa odseku 2 písm. c) deti a manžel rovným dielom, ak spĺňajú podmienky občianstva a trvalého pobytu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/52/2017](https://www.nsud.sk/data/att/da8/644128.1c7a98.pdf) — 27. 2. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-52-2017.md)
+  > „Pokiaľ ide o zmiernenie následkov majetkových krívd formou vydania veci, upravuje zákon č. 87/1991 Zb. podmienky a predpoklady založenia osobitného právneho vzťahu („reštitučného vzťahu“), ktorý vzniká medzi oprávnenou osobou (§ 3 zákona č. 87/1991 Zb.) a povinnou osobou (§ 4 zákona č. 87/1991 Zb.), a obsahom ktorého sú ich vzájomné práva a povinnosti pri vydaní veci v prípadoch uvedených v § 6 tohto zákona.“
+
 ### § 4 — Povinné osoby
 
 **Znenie predpisu:**
@@ -117,6 +127,11 @@ Ustanovenie § 4 vymedzuje povinné osoby, teda tých, ktorí sú povinní vec v
 **Odsek 2** rozširuje okruh povinných osôb na fyzické osoby, ktoré nadobudli vec od štátu, ak ju nadobudli v rozpore s vtedy platnými predpismi alebo na základe protiprávneho zvýhodnenia; povinnými sú aj im blízke osoby, na ktoré vec previedli. Fyzická osoba, ktorá vec od štátu nadobudla riadne a bez zvýhodnenia, povinnou osobou nie je a oprávnenej osobe vtedy prichádza do úvahy len finančná náhrada podľa § 13.
 
 Na § 4 nadväzujú § 15 a § 20 ods. 1, ktoré rovnaké vymedzenie preberajú pre správne a trestnoprávne vzťahy. Pri spore o vydanie veci je otázka, či žalovaný je povinnou osobou, prejudiciálnou podmienkou úspechu žaloby podľa § 5 ods. 4.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/52/2017](https://www.nsud.sk/data/att/da8/644128.1c7a98.pdf) — 27. 2. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-52-2017.md)
+  > „Pokiaľ ide o zmiernenie následkov majetkových krívd formou vydania veci, upravuje zákon č. 87/1991 Zb. podmienky a predpoklady založenia osobitného právneho vzťahu („reštitučného vzťahu“), ktorý vzniká medzi oprávnenou osobou (§ 3 zákona č. 87/1991 Zb.) a povinnou osobou (§ 4 zákona č. 87/1991 Zb.), a obsahom ktorého sú ich vzájomné práva a povinnosti pri vydaní veci v prípadoch uvedených v § 6 tohto zákona.“
 
 #### Vydanie veci
 
@@ -147,6 +162,13 @@ Ustanovenie § 5 upravuje postup a lehoty pri vydaní veci. Vydanie sa deje mimo
 **Odseky 4 a 5** upravujú súdnu cestu. Ak povinná osoba výzve nevyhovie, oprávnená osoba môže uplatniť nárok na súde do jedného roka od účinnosti zákona (odsek 4). Odsek 5 rieši konflikt viacerých oprávnených osôb: tí, ktorých včas uplatnené nároky neboli uspokojené, môžu žalovať osoby, ktorým sa vec vydala, tiež v jednoročnej lehote. **Odsek 6** oslobodzuje registráciu dohody a vydanie nehnuteľnosti od notárskych a správnych poplatkov.
 
 Príklad: Oprávnená osoba zaslala výzvu povinnej organizácii v lete 1991, organizácia však dohodu neuzavrela. Oprávnená osoba mohla podať žalobu na súd, ak tak urobila v ročnej lehote od 1. apríla 1991; po jej uplynutí nárok podľa § 5 ods. 4 nemožno úspešne uplatniť.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/93/2017](https://www.nsud.sk/data/att/89d/645061.aebd08.pdf) — 30. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-93-2017.md)
+  > „Po preskúmaní veci dovolací súd dospel k záveru, že právne posúdenie veci odvolacím súdom v otázke riadneho a včasného vyzvania povinnej osoby na vydanie veci oprávnenou osobou v zmysle § 5 ods. 2 zák. č. 87/1991 Zb., nie je správne.“
+  >
+  > „Navyše odvolacím súdom zvolený výklad ustanovenia § 5 ods. 2 zákona č. 87/1991 Zb. a spôsob jeho aplikácie na zistený skutkový stav … je prejavom výraznej nerovnováhy výkladu tohto reštitučného zákona v neprospech v ňom definovaných oprávnených osôb (viď nález ÚS SR sp. zn. 150/09 zo dňa 30. apríla 2009) a zároveň je v rozpore s účelom a cieľom tohto zákona.“
 
 ### § 6
 

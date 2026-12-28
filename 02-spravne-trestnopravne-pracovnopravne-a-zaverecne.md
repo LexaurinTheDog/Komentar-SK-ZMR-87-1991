@@ -232,6 +232,12 @@ Ustanovenie § 24 je hlavným ustanovením o dôchodkových dôsledkoch mimosúd
 
 Príklad: Robotník I. pracovnej kategórie bol v roku 1970 prepustený z politických dôvodov a ďalej pracoval v horšie platenej profesii. Doba od prepustenia do vzniku nároku na dôchodok sa mu hodnotí ako doba v I. kategórii a zárobok sa určí z posledného roka pred prepustením zvýšený o mzdový nárast.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/65/2024](https://obcan.justice.sk/content/public/item/98abfab4-f653-438d-9798-780b633298f0) — 30. 4. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-65-2024.md)
+  > „Najvyšší správny súd uvádza, že zákon č. 87/1991 Zb. o mimosúdnych rehabilitáciách nepodmieňuje zhodnotenie doby štúdia študentov vysokých škôl, vylúčených v rozhodnej dobe štúdia spôsobom uvedeným v ustanovení § 25 ods. 5 zákona tým, že ide len o prípady vylúčenia z denného štúdia, t.j. nie je viazané len na dennú formu štúdia a vzťahuje sa aj na tzv. externé štúdium/štúdium popri zamestnaní). Z toho je treba vyvodiť, že ide o špeciálnu úpravu zhodnotenia doby štúdia študentov vysokých škôl, vylúčených v rozhodnom období zo štúdia, vo vzťahu k obecným predpisom sociálneho zabezpečenia, ukladajúcim započítanie doby štúdia za podmienok a spôsobom v nich uvedených; ustanovení § 24 ods. 5 zákona č. 87/ 1991 Zb.“
+  *Poznámka:* Pasáž sa týka § 24 ods. 5 (zhodnotenie doby vysokoškolského štúdia); odkaz na „§ 25 ods. 5“ v odôvodnení zjavne smeruje k tomuto odseku.
+
 ### § 25
 
 **Znenie predpisu:**
@@ -309,6 +315,11 @@ Príklad: Muž zaradený do pomocného technického práporu zomrel pri pracovno
 > Ak došlo k neplatnému ukončeniu služobného pomeru vojakov z povolania alebo príslušníkov ozbrojených zborov, posudzujú sa nároky na sociálne dávky vyplývajúce zo zákonov o služobných pomeroch týchto osôb, ako keby boli prepustené z reorganizačných dôvodov. Pre výšku týchto dávok sa zhodnocuje skutočne vykonaná doba služby a dosiahnutý zárobok (základ pre výpočet dávky). Podrobnosti ustanoví v odbore svojej pôsobnosti Federálne ministerstvo obrany, Federálne ministerstvo vnútra a príslušné ústredné orgány štátnej správy republík.
 
 Ustanovenie § 30 rieši sociálne dávky vojakov z povolania a príslušníkov ozbrojených zborov, ktorých služobný pomer sa skončil neplatne v zmysle § 21. Ich nároky podľa zákonov o služobných pomeroch sa posudzujú tak, ako keby boli prepustení z reorganizačných dôvodov, čo je pre nich spravidla priaznivejší dôvod skončenia než prepustenie z dôvodov, ktoré im boli v rozhodnom období pričítané. Pre výšku dávok sa hodnotí skutočne vykonaná doba služby a skutočne dosiahnutý zárobok ako základ pre výpočet dávky; zákon teda neprekonáva fikciou dobu, ktorú osoba v službe nestrávila. Podrobnosti mali ustanoviť Federálne ministerstvo obrany, Federálne ministerstvo vnútra a príslušné ústredné orgány štátnej správy republík. Osvedčenie o dôvode skončenia vydávajú pre tieto osoby orgány podľa § 22 ods. 5 písm. a) a b).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Sk/33/2019](https://obcan.justice.sk/content/public/item/9af44d53-00a3-4b2f-9930-398f719869a1) — 27. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9Sk-33-2019.md)
+  > „Kasačný súd nesúhlasí s názorom sťažovateľa, že bolo potrebné v danom prípade prihliadať na ustanovenie § 30 zákona č. 87/1991 Zb. o mimosúdnych rehabilitáciách, pretože toto ustanovenie sa týka len nárokov na sociálne dávky vyplývajúce zo zákonov o služobných pomeroch týchto osôb (t. j. v danom prípade zákonom č. 114/1998 Z. z. o sociálnom zabezpečení vojakov), pričom konanie a rozhodovanie žalovanej vo veci starobného dôchodku sa riadi všeobecnými predpismi o sociálnom poistení.“
 
 #### PIATA ČASŤ — SPOLOČNÉ A ZÁVEREČNÉ USTANOVENIA
 
