@@ -7,7 +7,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 4 rozhodnutia, 
 | Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
 |---|---|---|---|---|---|
 | NS SR | [2Cdo/52/2017](NS-SR-2Cdo-52-2017.md) | 27. 2. 2019 | rozsudok | § 3; § 1; § 4 | [NS-SR-2Cdo-52-2017.md](NS-SR-2Cdo-52-2017.md) |
-| NS SR | [6Cdo/93/2017](NS-SR-6Cdo-93-2017.md) | 30. 5. 2018 | rozsudok | § 5 | [NS-SR-6Cdo-93-2017.md](NS-SR-6Cdo-93-2017.md) |
+| NS SR | [6Cdo/93/2017](NS-SR-6Cdo-93-2017.md) | 30. 5. 2018 | uznesenie | § 5 | [NS-SR-6Cdo-93-2017.md](NS-SR-6Cdo-93-2017.md) |
 | NS SR | [9Sk/33/2019](NS-SR-9Sk-33-2019.md) | 27. 5. 2020 | rozsudok | § 30 | [NS-SR-9Sk-33-2019.md](NS-SR-9Sk-33-2019.md) |
 | NSS SR | [6Ssk/65/2024](NSS-SR-6Ssk-65-2024.md) | 30. 4. 2025 | rozsudok | § 24 | [NSS-SR-6Ssk-65-2024.md](NSS-SR-6Ssk-65-2024.md) |
 

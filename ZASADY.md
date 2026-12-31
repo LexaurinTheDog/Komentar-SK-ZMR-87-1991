@@ -29,7 +29,7 @@ Vyťažených bolo 6 judikatúrnych téz z 4 miestnych rozhodnutí.
 
 ### [§ 5](01-predmet-upravy-a-obcianskopravne-vztahy.md)
 
-- *NS SR* [6Cdo/93/2017](judikatura/NS-SR-6Cdo-93-2017.md) ([plný text](https://www.nsud.sk/data/att/89d/645061.aebd08.pdf)) — 30. 5. 2018, rozsudok, citovaná pasáž
+- *NS SR* [6Cdo/93/2017](judikatura/NS-SR-6Cdo-93-2017.md) ([plný text](https://www.nsud.sk/data/att/89d/645061.aebd08.pdf)) — 30. 5. 2018, uznesenie, citovaná pasáž
   > „Po preskúmaní veci dovolací súd dospel k záveru, že právne posúdenie veci odvolacím súdom v otázke riadneho a včasného vyzvania povinnej osoby na vydanie veci oprávnenou osobou v zmysle § 5 ods. 2 zák. č. 87/1991 Zb., nie je správne.“
   >
   > „Navyše odvolacím súdom zvolený výklad ustanovenia § 5 ods. 2 zákona č. 87/1991 Zb. a spôsob jeho aplikácie na zistený skutkový stav … je prejavom výraznej nerovnováhy výkladu tohto reštitučného zákona v neprospech v ňom definovaných oprávnených osôb (viď nález ÚS SR sp. zn. 150/09 zo dňa 30. apríla 2009) a zároveň je v rozpore s účelom a cieľom tohto zákona.“
